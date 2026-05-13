@@ -48,7 +48,7 @@ const RULES: NormalizationRule[] = [
   { slug: 'papa_amarilla_kg', includes: ['papa', 'amarilla'] },
   { slug: 'papa_blanca_kg', includes: ['papa', 'blanca'] },
   { slug: 'cebolla_roja_kg', includes: ['cebolla', 'roja'] },
-  { slug: 'tomate_kg', includes: ['tomate'] },
+  { slug: 'tomate_kg', includes: ['tomate'], excludes: ['salsa', 'kétchup', 'ketchup'] },
   { slug: 'zanahoria_kg', includes: ['zanahoria'] },
   { slug: 'ajo_kg', includes: ['ajo'], excludes: ['vinagre'] },
   { slug: 'choclo_und', includes: ['choclo'] },
