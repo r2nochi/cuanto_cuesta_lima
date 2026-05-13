@@ -1,8 +1,13 @@
-import type { SupabaseClient } from '@supabase/supabase-js';
 import type { LimaDistrict } from '@cuanto/shared';
-import type { Database, Tables, TableInsert, Views, RpcReturns } from './database.types';
+import type { Tables, TableInsert, Views, RpcReturns } from './database.types';
+import type { createBrowserClient } from './browser';
 
-type Client = SupabaseClient<Database>;
+/**
+ * Tipo del cliente Supabase derivado de nuestro wrapper. Usa ReturnType para
+ * evitar incompatibilidades de generics entre versiones de supabase-js / ssr.
+ * Todos los wrappers (browser/server/mobile) retornan la misma forma.
+ */
+export type Client = ReturnType<typeof createBrowserClient>;
 
 // =============================================================================
 // PRODUCTOS Y CATÁLOGO

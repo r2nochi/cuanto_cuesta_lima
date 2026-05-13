@@ -28,6 +28,7 @@ export type ProductUnit = 'kg' | 'und' | 'lt' | 'gal' | 'm3' | 'pasaje' | 'menu'
 type EmptyUpdate = Record<string, never>;
 
 export type Database = {
+  __InternalSupabase: { PostgrestVersion: '13' };
   public: {
     Tables: {
       profiles: {

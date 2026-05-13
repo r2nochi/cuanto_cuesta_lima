@@ -21,8 +21,8 @@
   },
   "dependencies": {
     "@cuanto/shared": "workspace:*",
-    "@supabase/ssr": "^0.5.1",
-    "@supabase/supabase-js": "^2.45.4"
+    "@supabase/ssr": "^0.10.3",
+    "@supabase/supabase-js": "^2.105.0"
   },
   "devDependencies": {
     "typescript": "^5.6.3"

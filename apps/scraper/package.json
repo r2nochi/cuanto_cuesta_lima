@@ -16,7 +16,7 @@
   },
   "dependencies": {
     "@cuanto/shared": "workspace:*",
-    "@supabase/supabase-js": "^2.45.4",
+    "@supabase/supabase-js": "^2.105.0",
     "node-cron": "^3.0.3",
     "pino": "^9.4.0",
     "playwright": "^1.48.0"

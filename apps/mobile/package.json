@@ -18,7 +18,7 @@
     "@cuanto/supabase": "workspace:*",
     "@gorhom/bottom-sheet": "^5.0.0",
     "@react-native-async-storage/async-storage": "1.23.1",
-    "@supabase/supabase-js": "^2.45.4",
+    "@supabase/supabase-js": "^2.105.0",
     "expo": "~52.0.0",
     "expo-camera": "~16.0.0",
     "expo-constants": "~17.0.0",
